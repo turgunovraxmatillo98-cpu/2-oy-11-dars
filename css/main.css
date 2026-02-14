@@ -1,0 +1,219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+.container {
+  display: flex;
+  max-width: 1218px;
+  width: 100%;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.robit {
+  width: 50%;
+  height: 743px;
+  background-color: #3949ab;
+}
+.img1-1 {
+  margin-left: 68px;
+  margin-top: 68px;
+  width: 200px;
+  height: 49px;
+}
+.img2-2 {
+  width: 270px;
+  margin-left: 200px;
+  margin-top: 60px;
+}
+.matn {
+  margin-left: 200px;
+  margin-top: 40px;
+  color: white;
+}
+.matnlar {
+  margin-left: 235px;
+  margin-top: 10px;
+  color: white;
+}
+.img3-3 {
+  width: 100px;
+  margin-left: 295px;
+  margin-top: 50px;
+}
+.oq-tomon {
+  width: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+}
+.login {
+  width: 100%;
+  padding: 60px 50px;
+  background: #fff;
+}
+.welcome-title {
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+.input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+.forgot {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+  margin-bottom: 25px;
+  text-decoration: none;
+  color: #3949ab;
+}
+.btn {
+  width: 100%;
+  padding: 14px;
+  background: #3949ab;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.or {
+  text-align: center;
+  margin-bottom: 20px;
+  color: gray;
+  position: relative;
+}
+.or::before,
+.or::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 45%;
+  height: 1px;
+  background: #e0e0e0;
+}
+.or::before {
+  left: 0;
+}
+.or::after {
+  right: 0;
+}
+.social {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.social-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+.account {
+  text-align: center;
+  font-size: 13px;
+  margin-bottom: 15px;
+  color: #666;
+}
+.register {
+  width: 100%;
+  padding: 14px;
+  border-radius: 25px;
+  border: 2px solid #3949ab;
+  background: white;
+  color: #3949ab;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}
+.register:hover {
+  background: #3949ab;
+  color: white;
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    border-radius: 0;
+  }
+
+  .robit,
+  .oq-tomon {
+    width: 100%;
+    height: auto;
+  }
+
+  .robit {
+    padding-bottom: 40px;
+  }
+
+  .img1-1 {
+    margin: 30px auto;
+    display: block;
+  }
+
+  .markz {
+    text-align: center;
+  }
+
+  .img2-2 {
+    margin: 30px auto;
+    display: block;
+    width: 200px;
+  }
+
+  .matn,
+  .matnlar {
+    margin: 10px 0;
+  }
+
+  .img3-3 {
+    margin: 30px auto;
+    display: block;
+  }
+}
+
+@media (max-width: 576px) {
+  .login {
+    padding: 30px 20px;
+  }
+
+  .welcome-title {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .social {
+    flex-direction: column;
+  }
+
+  .social-btn {
+    width: 100%;
+  }
+
+  .btn,
+  .register {
+    font-size: 14px;
+  }
+}
